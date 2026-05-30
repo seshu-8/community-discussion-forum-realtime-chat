@@ -1,0 +1,50 @@
+/* ProfilePage.css */
+.profile-page { display: flex; flex-direction: column; gap: 20px; }
+
+.profile-header { padding: 0; overflow: hidden; }
+.profile-cover {
+  height: 120px;
+  background: linear-gradient(135deg, rgba(99,102,241,0.3) 0%, rgba(59,130,246,0.2) 50%, rgba(139,92,246,0.2) 100%);
+}
+.profile-info { padding: 0 28px 28px; }
+.profile-avatar-wrap {
+  position: relative;
+  display: inline-block;
+  margin-top: -36px;
+  margin-bottom: 16px;
+}
+.profile-avatar { width: 80px; height: 80px; border: 3px solid var(--bg-card); border-radius: 50%; }
+.profile-online { width: 14px; height: 14px; border-width: 3px; }
+
+.profile-name-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+.profile-username { font-size: 1.4rem; font-weight: 700; }
+
+.profile-bio-wrap { margin-bottom: 16px; }
+.bio-display { display: flex; align-items: flex-start; gap: 12px; }
+.profile-bio { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6; flex: 1; }
+.bio-edit { max-width: 500px; }
+
+.profile-meta { display: flex; gap: 20px; flex-wrap: wrap; }
+.meta-item { display: flex; align-items: center; gap: 6px; font-size: 0.82rem; color: var(--text-muted); }
+
+.profile-section { padding: 24px; }
+.section-title { font-size: 1rem; font-weight: 600; margin-bottom: 16px; }
+
+.profile-discussions { display: flex; flex-direction: column; gap: 2px; }
+.profile-disc-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  transition: var(--transition);
+}
+.profile-disc-item:hover { background: var(--bg-hover); }
+.profile-disc-title { font-size: 0.9rem; font-weight: 500; color: var(--text-primary); margin: 4px 0; }
+
+@media (max-width: 640px) {
+  .profile-info { padding: 0 16px 20px; }
+  .profile-username { font-size: 1.2rem; }
+}

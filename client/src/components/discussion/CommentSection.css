@@ -1,0 +1,81 @@
+/* CommentSection.css */
+.comment-section { padding: 24px; }
+.comment-section-title { font-size: 1rem; font-weight: 600; margin-bottom: 20px; }
+
+.comment-form { margin-bottom: 20px; }
+.reply-indicator {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.82rem;
+  color: var(--accent-light);
+  background: var(--accent-dim);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 10px;
+}
+.cancel-reply {
+  margin-left: auto;
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 0.78rem;
+}
+.cancel-reply:hover { color: var(--danger); }
+
+.comment-form-row { display: flex; gap: 12px; align-items: flex-start; }
+.comment-textarea { flex: 1; min-height: 80px; resize: vertical; }
+.comment-form-footer { display: flex; align-items: center; justify-content: space-between; margin-top: 10px; padding-left: 52px; }
+
+.locked-msg { font-size: 0.875rem; color: var(--text-muted); padding: 12px; background: var(--bg-hover); border-radius: var(--radius-sm); }
+.no-comments { text-align: center; color: var(--text-muted); padding: 40px; font-size: 0.875rem; }
+
+.comments-list { display: flex; flex-direction: column; gap: 4px; }
+
+.comment {
+  display: flex;
+  gap: 12px;
+  padding: 14px;
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+  animation: fadeInUp 0.2s ease;
+}
+.comment:hover { background: var(--bg-hover); }
+.comment-avatar { flex-shrink: 0; position: relative; }
+.comment-body { flex: 1; min-width: 0; }
+.comment-header { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+.comment-author { font-weight: 600; font-size: 0.875rem; color: var(--text-primary); }
+.comment-author:hover { color: var(--accent-light); }
+.comment-time { font-size: 0.78rem; }
+.comment-text { font-size: 0.875rem; color: var(--text-secondary); line-height: 1.6; white-space: pre-wrap; word-break: break-word; }
+
+.comment-actions { display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
+.comment-action-btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 100px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  cursor: pointer;
+  font-family: var(--font-sans);
+  transition: var(--transition);
+}
+.comment-action-btn:hover { background: var(--bg-primary); color: var(--text-primary); border-color: var(--border); }
+.action-active { color: var(--accent-light) !important; border-color: var(--accent) !important; background: var(--accent-dim) !important; }
+.action-danger:hover { color: var(--danger) !important; border-color: var(--danger) !important; }
+
+.replies {
+  margin-top: 12px;
+  margin-left: 8px;
+  border-left: 2px solid var(--border);
+  padding-left: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.reply { display: flex; gap: 10px; }
